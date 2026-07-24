@@ -1,0 +1,13 @@
+# Target labels
+ bootloader
+# Source files and their labels
+/home/anguy490/cse121-lab4/lab4_3/build/CMakeFiles/bootloader
+/home/anguy490/cse121-lab4/lab4_3/build/CMakeFiles/bootloader.rule
+/home/anguy490/cse121-lab4/lab4_3/build/CMakeFiles/bootloader-complete.rule
+/home/anguy490/cse121-lab4/lab4_3/build/bootloader-prefix/src/bootloader-stamp/bootloader-build.rule
+/home/anguy490/cse121-lab4/lab4_3/build/bootloader-prefix/src/bootloader-stamp/bootloader-configure.rule
+/home/anguy490/cse121-lab4/lab4_3/build/bootloader-prefix/src/bootloader-stamp/bootloader-download.rule
+/home/anguy490/cse121-lab4/lab4_3/build/bootloader-prefix/src/bootloader-stamp/bootloader-install.rule
+/home/anguy490/cse121-lab4/lab4_3/build/bootloader-prefix/src/bootloader-stamp/bootloader-mkdir.rule
+/home/anguy490/cse121-lab4/lab4_3/build/bootloader-prefix/src/bootloader-stamp/bootloader-patch.rule
+/home/anguy490/cse121-lab4/lab4_3/build/bootloader-prefix/src/bootloader-stamp/bootloader-update.rule

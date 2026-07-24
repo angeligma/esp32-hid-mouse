@@ -1,0 +1,2 @@
+source /home/anguy490/cse121-lab4/lab4_3/build/bootloader/gdbinit/symbols
+source /home/anguy490/cse121-lab4/lab4_3/build/bootloader/gdbinit/connect

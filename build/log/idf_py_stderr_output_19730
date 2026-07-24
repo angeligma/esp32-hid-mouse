@@ -1,0 +1,8 @@
+Command: /home/anguy490/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/anguy490/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace /home/anguy490/cse121-lab4/lab4_3/build/lab4_mouse_imu.elf /home/anguy490/cse121-lab4/lab4_3/build/bootloader/bootloader.elf -m '/home/anguy490/.espressif/python_env/idf6.0_py3.12_env/bin/python' '/home/anguy490/esp/esp-idf/tools/idf.py'
+[0;33m--- esp-idf-monitor 1.8.0 on /dev/ttyACM0 115200[0m
+[0;33m--- Quit: Ctrl+] | Menu: Ctrl+T | Help: Ctrl+T followed by Ctrl+H[0m
+[0m--- 0x42002d5e: [0;33mesp_intr_alloc_intrstatus_bind[0m[0m at [0;32m/home/anguy490/esp/esp-idf/components/esp_hw_support/intr_alloc.c[0m[0m:[1;31m582[0m
+[0m--- 0x403cbf10: [0;33mesp_bootloader_get_description[0m[0m at [0;32m/home/anguy490/esp/esp-idf/components/esp_bootloader_format/esp_bootloader_desc.c[0m[0m:[1;31m40[0m
+[0m--- 0x403ce710: [0;33mesp_flash_encryption_enabled[0m[0m at [0;32m/home/anguy490/esp/esp-idf/components/bootloader_support/src/flash_encrypt.c[0m[0m:[1;31m89[0m
+[0m--- 0x403cbf1a: [0;33mcall_start_cpu0[0m[0m at [0;32m/home/anguy490/esp/esp-idf/components/bootloader/subproject/main/bootloader_start.c[0m[0m:[1;31m25[0m
+[0m

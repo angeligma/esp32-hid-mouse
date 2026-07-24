@@ -1,0 +1,445 @@
+Command: /home/anguy490/.espressif/python_env/idf6.0_py3.12_env/bin/python /home/anguy490/esp/esp-idf/tools/idf_monitor.py -p /dev/ttyACM0 -b 115200 --toolchain-prefix riscv32-esp-elf- --target esp32c3 --revision 3 --decode-panic backtrace /home/anguy490/cse121-lab4/lab4_3/build/lab4_mouse_imu.elf /home/anguy490/cse121-lab4/lab4_3/build/bootloader/bootloader.elf -m '/home/anguy490/.espressif/python_env/idf6.0_py3.12_env/bin/python' '/home/anguy490/esp/esp-idf/tools/idf.py'
+[0;32mI (119) esp_image: segment 3: paddr=00040020 vaddr=42000020 sizeI (396) BLE_INIT: Bluetooth MAC: b4:3a:45:60:95:96[0m
+ESP-ROM:esp32c3-api1-20210207
+Build:Feb  7 2021
+rst:0x15 (USB_UART_CHIP_RESET),boot:0xc (SPI_FAST_FLASH_BOOT)
+Saved PC:0x42002d5e
+SPIWP:0xee
+mode:DIO, clock div:1
+load:0x3fcd5830,len:0x15c4
+load:0x403cbf10,len:0xc6c
+load:0x403ce710,len:0x2fc4
+entry 0x403cbf1a
+[0;32mI (24) boot: ESP-IDF v6.0-dev-2980-gab149384e1 2nd stage bootloader[0m
+[0;32mI (24) boot: compile time Dec  5 2025 15:10:54[0m
+[0;32mI (25) boot: chip revision: v0.4[0m
+[0;32mI (26) boot: efuse block revision: v1.3[0m
+[0;32mI (30) boot.esp32c3: SPI Speed      : 80MHz[0m
+[0;32mI (34) boot.esp32c3: SPI Mode       : DIO[0m
+[0;32mI (37) boot.esp32c3: SPI Flash Size : 2MB[0m
+[0;32mI (41) boot: Enabling RNG early entropy source...[0m
+[0;32mI (45) boot: Partition Table:[0m
+[0;32mI (48) boot: ## Label            Usage          Type ST Offset   Length[0m
+[0;32mI (54) boot:  0 nvs              WiFi data        01 02 00009000 00006000[0m
+[0;32mI (61) boot:  1 phy_init         RF data          01 01 0000f000 00001000[0m
+[0;32mI (67) boot:  2 factory          factory app      00 00 00010000 00177000[0m
+[0;32mI (74) boot: End of partition table[0m
+[0;32mI (77) esp_image: segment 0: paddr=00010020 vaddr=3c0a0020 size=22e3ch (142908) map[0m
+[0;32mI (107) esp_image: segment 1: paddr=00032e64 vaddr=3fc92800 size=02374h (  9076) load[0m
+[0;32mI (109) esp_image: segment 2: paddr=000351e0 vaddr=40380000 size=0ae38h ( 44600) load[0m
+[0;32mI (119) esp_image: segment 3: paddr=00040020 vaddr=42000020 size=96450h (615504) map[0m
+[0;32mI (215) esp_image: segment 4: paddr=000d6478 vaddr=4038ae38 size=07998h ( 31128) load[0m
+[0;32mI (222) esp_image: segment 5: paddr=000dde18 vaddr=50000000 size=00020h (    32) load[0m
+[0;32mI (227) boot: Loaded app from partition at offset 0x10000[0m
+[0;32mI (227) boot: Disabling RNG early entropy source...[0m
+[0;32mI (241) cpu_start: Unicore app[0m
+[0;32mI (249) cpu_start: GPIO 20 and 21 are used as console UART I/O pins[0m
+[0;32mI (249) cpu_start: Pro cpu start user code[0m
+[0;32mI (249) cpu_start: cpu freq: 160000000 Hz[0m
+[0;32mI (251) app_init: Application information:[0m
+[0;32mI (255) app_init: Project name:     lab4_mouse_imu[0m
+[0;32mI (259) app_init: App version:      4d3f3c8-dirty[0m
+[0;32mI (264) app_init: Compile time:     Dec  5 2025 15:10:53[0m
+[0;32mI (269) app_init: ELF file SHA256:  9715dd395...[0m
+[0;32mI (273) app_init: ESP-IDF:          v6.0-dev-2980-gab149384e1[0m
+[0;32mI (279) efuse_init: Min chip rev:     v0.3[0m
+[0;32mI (282) efuse_init: Max chip rev:     v1.99 [0m
+[0;32mI (286) efuse_init: Chip rev:         v0.4[0m
+[0;32mI (290) heap_init: Initializing. RAM available for dynamic allocation:[0m
+[0;32mI (297) heap_init: At 3FC99020 len 00026FE0 (155 KiB): RAM[0m
+[0;32mI (302) heap_init: At 3FCC0000 len 0001C710 (113 KiB): Retention RAM[0m
+[0;32mI (308) heap_init: At 3FCDC710 len 00002950 (10 KiB): Retention RAM[0m
+[0;32mI (314) heap_init: At 50000020 len 00001FC8 (7 KiB): RTCRAM[0m
+[0;32mI (320) spi_flash: detected chip: generic[0m
+[0;32mI (323) spi_flash: flash io: dio[0m
+[0;33mW (326) spi_flash: Detected size(4096k) larger than the size in the binary image header(2048k). Using the size in the binary image header.[0m
+[0;33mW (338) i2c: This driver is an old driver, please migrate your application code to adapt `driver/i2c_master.h`[0m
+[0;32mI (348) sleep_gpio: Configure to isolate all GPIO pins in sleep state[0m
+[0;32mI (354) sleep_gpio: Enable automatic switching of GPIO sleep configuration[0m
+[0;32mI (361) coexist: coex firmware version: 0cec0ed[0m
+[0;32mI (365) coexist: coexist rom version 9387209[0m
+[0;32mI (369) main_task: Started on CPU0[0m
+[0;32mI (369) main_task: Calling app_main()[0m
+[0;32mI (379) HID_DEV_DEMO: setting hid gap, mode:1[0m
+[0;32mI (379) BLE_INIT: BT controller compile version [18b5cbe][0m
+[0;32mI (379) BLE_INIT: Using main XTAL as clock source[0m
+[0;32mI (379) BLE_INIT: Feature Config, ADV:1, BLE_50:1, DTM:1, SCAN:1, CCA:0, SMP:1, CONNECT:1[0m
+[0;32mI (389) BLE_INIT: Bluetooth MAC: b4:3a:45:60:95:96[0m
+[0;32mI (399) phy_init: phy_version 1201,bae5dd99,Mar  3 2025,15:36:21[0m
+[0;33mW (459) BT_HCI: opcode=0x0c14, status= 01: Illegal Command[0m
+[0;32mI (459) HID_DEV_DEMO: setting ble device[0m
+[0;32mI (469) HID_DEV_BLE: START[0m
+[0;32mI (469) main_task: Returned from app_main()[0m
+[0;32mI (3239) HID_DEV_BLE: CONNECT[0m
+[0;32mI (3239) HID_DEV_DEMO: Mouse task starting: init I2C + IMU[0m
+[1;31mE (3239) i2c: i2c_set_timeout(969): i2c timing value error[0m
+[0;32mI (3239) HID_DEV_DEMO: Scanning for ICM-42670...[0m
+[0;32mI (3239) HID_DEV_DEMO: ICM-42670 detected at 0x68 (WHO_AM_I=0x67)[0m
+[0;32mI (3249) HID_DEV_DEMO: Soft reset...[0m
+[0;32mI (3269) HID_DEV_DEMO: WHO_AM_I OK (0x67)[0m
+[0;32mI (3269) HID_DEV_DEMO: Enabling accelerometer...[0m
+[0;32mI (3289) HID_DEV_DEMO: PWR_MGMT0 = 0x03[0m
+[0;32mI (3289) HID_DEV_DEMO: ACCEL_CONFIG0 = 0x69[0m
+[0;32mI (3289) HID_DEV_DEMO: Sensor ready[0m
+[1;31mE (3589) BT_SMP: Value for numeric comparison = 574496[0m
+[0;32mI (3589) ESP_HID_GAP: BLE GAP NC_REQ passkey:574496[0m
+[1;31mE (3689) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3709) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3729) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3749) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3769) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3789) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3809) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3829) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3849) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3869) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3889) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3909) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3929) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3949) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3969) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (3989) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4009) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4029) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4049) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4069) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4089) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4109) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4129) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4149) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4169) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4189) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4209) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4229) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4249) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4269) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4289) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4309) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4329) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4349) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4369) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4389) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4409) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4429) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4449) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4469) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4489) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4509) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4529) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4549) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4569) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4589) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4609) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4629) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4649) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4669) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4689) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4709) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4729) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4749) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4769) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4789) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4809) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4829) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4849) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4869) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4889) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4909) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4929) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4949) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4969) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (4989) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5009) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5029) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5049) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5069) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5089) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5109) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5129) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5149) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5169) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5189) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5209) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5229) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5249) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5269) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5289) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5309) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5329) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5349) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5369) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5389) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5409) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5429) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5449) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5469) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5489) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5509) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5529) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5549) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5569) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5589) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5609) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5629) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5649) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5669) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5689) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5709) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5729) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5749) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5769) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5789) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5809) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5829) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5849) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5869) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5889) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5909) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5929) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5949) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5969) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (5989) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6009) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6029) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6049) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6069) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6089) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6109) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6129) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6149) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6169) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6189) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6209) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6229) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6249) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6269) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6289) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6309) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6329) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6349) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6369) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6389) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6409) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6429) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6449) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6469) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6489) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6509) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6529) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6549) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6569) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6589) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6609) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6629) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6649) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6669) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6689) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6709) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6729) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6749) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6769) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6789) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6809) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6829) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6849) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6869) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6889) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6909) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6929) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6949) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6969) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (6989) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7009) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7029) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7049) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7069) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7089) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7109) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7129) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7149) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7169) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7189) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7209) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7229) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7249) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7269) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7289) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7309) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7329) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7349) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7369) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7389) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7409) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7429) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7449) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7469) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7489) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7509) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7529) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7549) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7569) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7589) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7609) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7629) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7649) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7669) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7689) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7709) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7729) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7749) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7769) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7789) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7809) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7829) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7849) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7869) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7889) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7909) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7929) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7949) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7969) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (7989) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8009) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8029) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8049) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8069) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8089) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8109) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8129) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8149) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8169) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8189) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8209) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8229) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8249) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8269) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8289) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8309) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8329) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8349) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8369) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8389) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8409) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8429) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8449) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8469) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8489) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8509) BLE_HIDD: Indicate Not Enabled: 0[0m
+[0;33mW (8509) BT_SMP: FOR LE SC LTK IS USED INSTEAD OF STK[0m
+[1;31mE (8529) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8549) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8569) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8589) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8609) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8629) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8649) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8669) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8689) BLE_HIDD: Indicate Not Enabled: 0[0m
+[0;32mI (8689) ESP_HID_GAP: BLE GAP KEY type = ESP_LE_KEY_LENC[0m
+[0;32mI (8689) ESP_HID_GAP: BLE GAP KEY type = ESP_LE_KEY_PENC[0m
+[0;32mI (8689) ESP_HID_GAP: BLE GAP KEY type = ESP_LE_KEY_LID[0m
+[1;31mE (8709) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8729) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8749) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8769) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8789) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8809) BLE_HIDD: Indicate Not Enabled: 0[0m
+[0;32mI (8819) ESP_HID_GAP: BLE GAP KEY type = ESP_LE_KEY_PID[0m
+[1;31mE (8829) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8869) BLE_HIDD: Indicate Not Enabled: 0[0m
+[0;32mI (8879) ESP_HID_GAP: BLE GAP AUTH SUCCESS[0m
+[1;31mE (8889) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8909) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8929) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8949) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8969) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (8989) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9009) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9029) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9049) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9069) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9089) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9109) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9129) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9149) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9169) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9189) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9209) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9229) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9249) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9269) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9289) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9309) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9329) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9349) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9369) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9389) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9409) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9429) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9449) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9469) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9489) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9509) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9529) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9549) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9569) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9589) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9609) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9629) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9649) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9669) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9689) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9709) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9729) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9749) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9769) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9789) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9809) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9829) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9849) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9869) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9889) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9909) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9929) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9949) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9969) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (9989) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10009) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10029) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10049) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10069) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10089) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10109) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10129) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10149) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10169) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10189) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10209) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10229) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10249) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10269) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10289) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10309) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10329) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10349) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10369) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10389) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10409) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10429) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10449) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10469) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10489) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10509) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10529) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10549) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10569) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10589) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10609) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10629) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10649) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10669) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10689) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10709) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10729) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10749) BLE_HIDD: Indicate Not Enabled: 0[0m
+[1;31mE (10769) BLE_HIDD: Indicate Not Enabled: 0[0m

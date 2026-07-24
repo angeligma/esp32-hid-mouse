@@ -1,0 +1,13 @@
+menu "Example Configuration"
+
+config EXAMPLE_HID_DEVICE_ROLE
+    int "HID Device Role"
+    range 1 3
+    default 3
+    help
+        1: Consumer control (media keys)
+        2: Keyboard
+        3: Mouse
+
+endmenu
+
